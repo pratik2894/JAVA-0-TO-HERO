@@ -10,7 +10,7 @@ public interface Car {
     // by default method's of interfaces are abstract
     default void defaultSound(){
         System.out.println("This is an default car sound !! ");
-    }
+    } // Java 8  feature
     static void MusicSystem(){
         System.out.println("This is default Music system for Car ! ");
     }

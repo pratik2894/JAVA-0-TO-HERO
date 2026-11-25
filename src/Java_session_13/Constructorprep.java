@@ -27,10 +27,10 @@ public class Constructorprep {
     // 2. parameterized constructor
 
     Constructorprep(){
+        this(100 , 200 );
         this.a = 10;
         this.b = 20;
         this.c = 30;
-        this(100 , 200 );
         System.out.println("This is an Parent class constructor !!!! ");
     }
     Constructorprep(int a , int b , int c){

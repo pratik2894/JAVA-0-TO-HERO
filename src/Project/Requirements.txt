@@ -1,0 +1,17 @@
+Student management system : university
+// 1 - system should add a new student
+// 2 - system should update the student data
+// 3 - system should search a student
+// 4 - delete student
+// 5 - whole operation should be a menu-driven
+
+// classes
+// Student.java
+// Name , id , age , department , class , Gender , Education , course , marks
+
+// Education.java
+// past college/school ,  results
+
+// services : 1. add() , remove() , update() , get()
+
+// interface : studentRepo
